@@ -13,3 +13,4 @@ https://github.com/paulirish/git-open
 - [git show-branch (Git) - Git 中文开发手册 - 开发者手册 - 云+社区 - 腾讯云](https://cloud.tencent.com/developer/section/1138733)
 - [git show-branch 详解_薛瑄的博客-CSDN博客](https://blog.csdn.net/xx326664162/article/details/49126557)
 - [一种自动识别并创建 MR/PR 解决思路 · 语雀](https://yuque.antfin-inc.com/wealth-h5/billion/bz46n3)
+  - https://github.com/nightink/gitflow-kit/blob/master/lib/index.js
